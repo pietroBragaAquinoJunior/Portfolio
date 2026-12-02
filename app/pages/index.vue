@@ -81,19 +81,24 @@ onMounted(async () => {
 const aumentarDiminuirBola = () => {
     const tl = gsap.timeline();
     tl.to("#box", {
-        boxShadow: "0 0 63px 40px rgba(124, 58, 237, 0.24), 0 4px 8px -2px rgba(16, 24, 40, 0.08), 0 16px 32px -8px rgba(16, 24, 40, 0.14);"
+        height: "150px",
+        width: "150px",
+        boxShadow: "0 0 63px 40px rgba(247, 255, 72, 0.8)",
+        rotateZ: "180deg",
+        duration: 1.5
     })
     tl.to("#box", {
         height: "100px",
         width: "100px",
         duration: 1.5,
         rotateZ: "0deg",
+        boxShadow: "0 0 0 0 rgba(247, 255, 72, 0.8)"
     })
 }
 </script>
 
 <template>
-    <div class="bg-[#1b1b1b] h-screen">
+    <div class="bg-[#ebebeb] h-screen">
         <div id="box" class="bg-[url(/images/colors.jpg)] rounded-full h-[100px] w-[100px] absolute left-[50%] cursor-pointer" @click="aumentarDiminuirBola">
 
         </div>
